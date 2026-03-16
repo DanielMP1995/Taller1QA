@@ -43,7 +43,7 @@ class Playlist(Iterable):
         return PlaylistIterator(self._lista)
 
 
-# Prueba
+
 mi_musica = Playlist()
 mi_musica.agregar(Cancion("Starboy", "The Weeknd"))
 mi_musica.agregar(Cancion("Blue Jeans", "Lana del Rey"))
